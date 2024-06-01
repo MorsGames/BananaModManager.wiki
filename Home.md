@@ -1,4 +1,4 @@
-# Welcome to the FAQ! If you're having trouble with Banana Mod Manager, check below to see if your issue is listed. if not, join our [Discord](https://discord.gg/dbNTKSU2Rt) and ask for help in the support channel!
+## Welcome to the FAQ! If you're having trouble with Banana Mod Manager, check below to see if your issue is listed. if not, join our [Discord](https://discord.gg/dbNTKSU2Rt) and ask for help in the support channel!
 
 # Q: How do I set up mods correctly?
 A: To set up mods for Banana Mod Manager, make sure each mod has its own subfolder in the `mods` directory. In that folder, make sure that the mod's `*.dll` and `*.json` files are in that directory. If a mod has other files beyond the required DLL and JSON files, make sure they are installed properly according to that mod - whether that means in sub-folders or in the same directory as the required files. A proper example of how the mods folder should be set up is included in the `Speedrun.Legal.Mods.zip` included with each release of BMM - copying those folders directly into your `mods` folder will set up each of those mods.
